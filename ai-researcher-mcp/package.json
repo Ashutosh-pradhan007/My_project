@@ -1,0 +1,36 @@
+{
+  "name": "ai-researcher-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc -p .",
+    "start": "node dist/server.js",
+    "dev": "nodemon --watch src --exec ts-node src/server.ts",
+    "test": "echo \"No tests\" && exit 0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "MCP server providing research tools (readability extraction, scraping, YouTube transcript, PDF text, web search).",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.2",
+    "@mozilla/readability": "^0.6.0",
+    "cheerio": "^1.1.2",
+    "jsdom": "^26.1.0",
+    "node-fetch": "^3.3.2",
+    "pdf-parse": "^1.1.1",
+    "turndown": "^7.2.0",
+    "youtube-transcript": "^1.2.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/cheerio": "^0.22.35",
+    "@types/jsdom": "^21.1.7",
+    "@types/node": "^24.2.0",
+    "@types/turndown": "^5.0.5",
+    "nodemon": "^3.1.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
