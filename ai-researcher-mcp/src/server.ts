@@ -4,7 +4,7 @@ import { JSDOM } from "jsdom";
 import TurndownService from "turndown";
 import { Readability } from "@mozilla/readability";
 import { load } from "cheerio";
-import pdf from "pdf-parse";
+import pdf from "pdf-parse/lib/pdf-parse.js";
 import { z } from "zod";
 
 const turndown = new TurndownService({ headingStyle: "atx" });

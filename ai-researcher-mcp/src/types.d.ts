@@ -1,1 +1,1 @@
-declare module "pdf-parse" { const pdf: any; export default pdf; }
+declare module "pdf-parse/lib/pdf-parse.js" { const pdf: any; export default pdf; }
